@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>XSS PRO Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>⚡ XSS PRO TOOL</h1>
+
+<div class="auth">
+  <input id="user" placeholder="Username">
+  <input id="pass" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<hr>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Search payload...">
+  <select id="category">
+    <option value="">All</option>
+    <option value="basic">Basic</option>
+    <option value="event">Event</option>
+  </select>
+</div>
+
+<div id="results"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

