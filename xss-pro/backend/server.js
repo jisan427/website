@@ -1,17 +1,8 @@
-const express = require('express');
 const mongoose = require('mongoose');
-const cors = require('cors');
 
-const app = express();
-app.use(express.json());
-app.use(cors());
-
-mongoose.connect('mongodb://127.0.0.1/xsspro', {
-  useNewUrlParser:true,
-  useUnifiedTopology:true
-});
-
-app.use('/api/auth', require('./routes/auth'));
-app.use('/api/payload', require('./routes/payload'));
-
-app.listen(3000, ()=> console.log("Server running on port 3000"));
+mongoose.connect('mongodb+srv://hack07baby_db_user@admin:))9HACKtivist-90-login_from-798&&-@cluster0.mongodb.net/xss-pro?retryWrites=true&w=majority', {
+useNewUrlParser: true,
+useUnifiedTopology: true
+})
+.then(()=> console.log("MongoDB connected"))
+.catch(err => console.log(err));
